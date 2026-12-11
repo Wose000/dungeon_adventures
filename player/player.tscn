@@ -1,19 +1,26 @@
 [gd_scene format=3 uid="uid://bomo2ww7ntvkk"]
 
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_qstqr"]
+[ext_resource type="Script" uid="uid://dvx6fa7p2l3w" path="res://player/player.gd" id="1_oul6g"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vf6ay"]
 
-[node name="Player" type="Node3D" unique_id=565059943]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vf6ay"]
+albedo_color = Color(1, 0, 1, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_qstqr"]
+material = SubResource("StandardMaterial3D_vf6ay")
+
+[node name="Player" type="CharacterBody3D" unique_id=1723893171]
+script = ExtResource("1_oul6g")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=164338180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0268306, 0)
+shape = SubResource("CapsuleShape3D_vf6ay")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1960466228]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0268306, 0)
 mesh = SubResource("CapsuleMesh_qstqr")
 
-[node name="CharacterBody3D" type="CharacterBody3D" parent="MeshInstance3D" unique_id=1197743536]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/CharacterBody3D" unique_id=164338180]
-shape = SubResource("CapsuleShape3D_vf6ay")
-
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1469198798]
 transform = Transform3D(1, 0, 0, 0, 0.90313846, 0.42934945, 0, -0.42934945, 0.90313846, 0, 5.4759865, 4.1420546)
+current = true
