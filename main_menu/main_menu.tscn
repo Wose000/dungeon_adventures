@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://ylks3sxo63ce"]
+
+[ext_resource type="Script" uid="uid://cao5vvyjx2yxe" path="res://main_menu/main_menu.gd" id="1_oa53l"]
+
+[node name="MainMenu" type="Control" unique_id=1533933354 node_paths=PackedStringArray("join_game_button")]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_oa53l")
+join_game_button = NodePath("VBoxContainer/JoinGame")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=853708285]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 376.0
+offset_top = 308.5
+offset_right = 776.0
+offset_bottom = 339.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+metadata/_edit_lock_ = true
+
+[node name="JoinGame" type="Button" parent="VBoxContainer" unique_id=1075406357]
+layout_mode = 2
+size_flags_vertical = 6
+text = "Join Game"

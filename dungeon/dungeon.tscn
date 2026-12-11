@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bfu4evufol5pu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pbm03"]
+albedo_color = Color(0.39465207, 0.3847011, 0.2624248, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_vf6ay"]
+material = SubResource("StandardMaterial3D_pbm03")
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_vf6ay"]
+
+[node name="Dungeon" type="Node3D" unique_id=191764079]
+
+[node name="Node3D" type="Node3D" parent="." unique_id=431782511]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Node3D" unique_id=170201236]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D/StaticBody3D" unique_id=1115392960]
+mesh = SubResource("PlaneMesh_vf6ay")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/StaticBody3D" unique_id=50599502]
+shape = SubResource("WorldBoundaryShape3D_vf6ay")
